@@ -1,0 +1,338 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 460" width="1440" height="460">
+<title>Ren · The New Renaissance.</title>
+<defs>
+  <radialGradient id="fire" cx="15%" cy="74%" r="97%">
+    <stop stop-color="#4b0b22"/><stop offset=".42" stop-color="#bd2220"/>
+    <stop offset=".77" stop-color="#fd6115"/><stop offset=".95" stop-color="#ffc985"/><stop offset="1" stop-color="#fff4c6"/>
+  </radialGradient>
+  <radialGradient id="wine" cx="30%" cy="40%" r="83%">
+    <stop stop-color="#151329"/><stop offset=".43" stop-color="#41203d"/>
+    <stop offset=".73" stop-color="#a01b32"/><stop offset=".95" stop-color="#fb7b55"/><stop offset="1" stop-color="#ffcca5"/>
+  </radialGradient>
+</defs>
+<rect width="1440" height="460" fill="#f8f7f2"/>
+<g stroke="#ffe7c1" stroke-width="1.15" stroke-opacity=".72">
+<ellipse data-time="5" transform="translate(1191.52 95.91) rotate(568.49)" rx="151.30" ry="47.67" fill="url(#wine)"/>
+<ellipse data-time="4.975" transform="translate(1186.24 98.67) rotate(568.41)" rx="148.97" ry="48.11" fill="url(#wine)"/>
+<ellipse data-time="5.025" transform="translate(1196.78 93.24) rotate(568.57)" rx="146.27" ry="45.93" fill="url(#wine)"/>
+<ellipse data-time="4.95" transform="translate(1180.94 101.50) rotate(568.31)" rx="152.33" ry="49.20" fill="url(#wine)"/>
+<ellipse data-time="5.05" transform="translate(1202.01 90.68) rotate(568.66)" rx="142.12" ry="44.12" fill="url(#wine)"/>
+<ellipse data-time="4.925" transform="translate(1175.63 104.39) rotate(568.18)" rx="153.59" ry="49.76" fill="url(#wine)"/>
+<ellipse data-time="5.075" transform="translate(1207.22 88.24) rotate(568.79)" rx="143.63" ry="43.00" fill="url(#wine)"/>
+<ellipse data-time="4.9" transform="translate(1170.30 107.32) rotate(568.00)" rx="152.66" ry="49.77" fill="url(#wine)"/>
+<ellipse data-time="5.1" transform="translate(1212.41 85.94) rotate(568.98)" rx="147.74" ry="42.11" fill="url(#wine)"/>
+<ellipse data-time="4.875" transform="translate(1164.96 110.27) rotate(567.74)" rx="148.86" ry="49.12" fill="url(#wine)"/>
+<ellipse data-time="5.125" transform="translate(1217.56 83.80) rotate(569.24)" rx="152.12" ry="41.11" fill="url(#wine)"/>
+<ellipse data-time="4.85" transform="translate(1159.61 113.23) rotate(567.39)" rx="144.97" ry="48.24" fill="url(#wine)"/>
+<ellipse data-time="5.15" transform="translate(1222.68 81.83) rotate(569.58)" rx="165.21" ry="41.31" fill="url(#wine)"/>
+<ellipse data-time="4.825" transform="translate(1154.25 116.19) rotate(566.95)" rx="135.48" ry="46.30" fill="url(#wine)"/>
+<ellipse data-time="5.175" transform="translate(1227.77 80.05) rotate(570.03)" rx="173.87" ry="40.72" fill="url(#wine)"/>
+<ellipse data-time="4.8" transform="translate(1148.87 119.11) rotate(566.38)" rx="128.97" ry="44.60" fill="url(#wine)"/>
+<ellipse data-time="5.2" transform="translate(1232.82 78.47) rotate(570.60)" rx="188.36" ry="40.93" fill="url(#wine)"/>
+<ellipse data-time="4.775" transform="translate(1143.49 122.01) rotate(565.67)" rx="121.66" ry="42.56" fill="url(#wine)"/>
+<ellipse data-time="5.225" transform="translate(1237.83 77.11) rotate(571.30)" rx="195.69" ry="39.98" fill="url(#wine)"/>
+<ellipse data-time="4.75" transform="translate(1138.10 124.84) rotate(564.82)" rx="118.03" ry="40.88" fill="url(#wine)"/>
+<ellipse data-time="5.25" transform="translate(1242.80 75.97) rotate(572.15)" rx="206.16" ry="39.46" fill="url(#wine)"/>
+<ellipse data-time="4.725" transform="translate(1132.71 127.62) rotate(563.81)" rx="115.49" ry="39.18" fill="url(#wine)"/>
+<ellipse data-time="5.275" transform="translate(1247.72 75.08) rotate(573.17)" rx="209.87" ry="37.90" fill="url(#wine)"/>
+<ellipse data-time="4.7" transform="translate(1127.31 130.31) rotate(562.62)" rx="117.25" ry="37.96" fill="url(#wine)"/>
+<ellipse data-time="5.3" transform="translate(1252.58 74.43) rotate(574.36)" rx="210.49" ry="35.86" fill="url(#fire)"/>
+<ellipse data-time="4.675" transform="translate(1121.91 132.92) rotate(561.24)" rx="123.47" ry="37.24" fill="url(#wine)"/>
+<ellipse data-time="5.325" transform="translate(1257.40 74.04) rotate(575.73)" rx="211.33" ry="33.88" fill="url(#fire)"/>
+<ellipse data-time="4.65" transform="translate(1116.50 135.43) rotate(559.67)" rx="130.86" ry="36.56" fill="url(#wine)"/>
+<ellipse data-time="5.35" transform="translate(1262.15 73.93) rotate(577.30)" rx="207.31" ry="31.19" fill="url(#fire)"/>
+<ellipse data-time="4.625" transform="translate(1111.09 137.84) rotate(557.89)" rx="143.56" ry="36.56" fill="url(#wine)"/>
+<ellipse data-time="5.375" transform="translate(1266.85 74.09) rotate(579.08)" rx="201.44" ry="28.29" fill="url(#fire)"/>
+<ellipse data-time="4.6" transform="translate(1105.67 140.12) rotate(555.91)" rx="156.91" ry="36.54" fill="url(#wine)"/>
+<ellipse data-time="5.4" transform="translate(1271.48 74.53) rotate(581.07)" rx="188.10" ry="24.34" fill="url(#fire)"/>
+<ellipse data-time="4.575" transform="translate(1100.26 142.29) rotate(553.70)" rx="173.23" ry="36.89" fill="url(#wine)"/>
+<ellipse data-time="5.425" transform="translate(1276.03 75.26) rotate(583.27)" rx="185.76" ry="22.15" fill="url(#fire)"/>
+<ellipse data-time="4.55" transform="translate(1094.84 144.32) rotate(551.27)" rx="185.88" ry="36.61" fill="url(#wine)"/>
+<ellipse data-time="5.45" transform="translate(1280.52 76.28) rotate(585.70)" rx="175.67" ry="18.90" fill="url(#fire)"/>
+<ellipse data-time="4.525" transform="translate(1089.42 146.23) rotate(548.61)" rx="197.25" ry="36.10" fill="url(#wine)"/>
+<ellipse data-time="5.475" transform="translate(1284.92 77.60) rotate(588.36)" rx="171.53" ry="16.69" fill="url(#fire)"/>
+<ellipse data-time="4.5" transform="translate(1084.00 148.00) rotate(545.73)" rx="206.80" ry="35.29" fill="url(#wine)"/>
+<ellipse data-time="5.5" transform="translate(1289.25 79.21) rotate(591.25)" rx="168.06" ry="14.72" fill="url(#fire)"/>
+<ellipse data-time="4.475" transform="translate(1078.58 149.63) rotate(542.61)" rx="215.82" ry="34.40" fill="url(#wine)"/>
+<ellipse data-time="5.525" transform="translate(1293.48 81.11) rotate(594.36)" rx="167.83" ry="13.40" fill="url(#fire)"/>
+<ellipse data-time="4.45" transform="translate(1073.16 151.13) rotate(539.27)" rx="215.69" ry="32.15" fill="url(#wine)"/>
+<ellipse data-time="5.55" transform="translate(1297.63 83.31) rotate(597.70)" rx="171.41" ry="12.84" fill="url(#fire)"/>
+<ellipse data-time="4.425" transform="translate(1067.74 152.49) rotate(535.70)" rx="215.88" ry="30.00" fill="url(#wine)"/>
+<ellipse data-time="5.575" transform="translate(1301.68 85.79) rotate(601.27)" rx="176.14" ry="12.62" fill="url(#fire)"/>
+<ellipse data-time="4.4" transform="translate(1062.33 153.71) rotate(531.91)" rx="218.23" ry="28.24" fill="url(#wine)"/>
+<ellipse data-time="5.6" transform="translate(1305.62 88.56) rotate(605.07)" rx="184.71" ry="13.18" fill="url(#fire)"/>
+<ellipse data-time="4.375" transform="translate(1056.91 154.80) rotate(527.89)" rx="217.72" ry="26.13" fill="url(#wine)"/>
+<ellipse data-time="5.625" transform="translate(1309.46 91.60) rotate(609.08)" rx="188.09" ry="13.16" fill="url(#fire)"/>
+<ellipse data-time="4.35" transform="translate(1051.50 155.77) rotate(523.67)" rx="216.23" ry="23.98" fill="url(#wine)"/>
+<ellipse data-time="5.65" transform="translate(1313.19 94.92) rotate(613.30)" rx="196.97" ry="14.16" fill="url(#fire)"/>
+<ellipse data-time="4.325" transform="translate(1046.09 156.61) rotate(519.24)" rx="216.97" ry="22.30" fill="url(#wine)"/>
+<ellipse data-time="5.675" transform="translate(1316.81 98.50) rotate(617.73)" rx="202.63" ry="14.88" fill="url(#fire)"/>
+<ellipse data-time="4.3" transform="translate(1040.69 157.34) rotate(514.62)" rx="218.29" ry="20.84" fill="url(#wine)"/>
+<ellipse data-time="5.7" transform="translate(1320.30 102.33) rotate(622.36)" rx="202.20" ry="14.88" fill="url(#fire)"/>
+<ellipse data-time="4.275" transform="translate(1035.29 157.97) rotate(509.81)" rx="225.32" ry="20.41" fill="url(#wine)"/>
+<ellipse data-time="5.725" transform="translate(1323.67 106.40) rotate(627.17)" rx="203.28" ry="15.31" fill="url(#fire)"/>
+<ellipse data-time="4.25" transform="translate(1029.90 158.49) rotate(504.82)" rx="231.14" ry="19.97" fill="url(#wine)"/>
+<ellipse data-time="5.75" transform="translate(1326.90 110.70) rotate(632.15)" rx="199.61" ry="15.21" fill="url(#fire)"/>
+<ellipse data-time="4.225" transform="translate(1024.51 158.93) rotate(499.67)" rx="237.05" ry="19.74" fill="url(#wine)"/>
+<ellipse data-time="5.775" transform="translate(1330.00 115.22) rotate(637.30)" rx="198.00" ry="15.62" fill="url(#fire)"/>
+<ellipse data-time="4.2" transform="translate(1019.13 159.29) rotate(494.38)" rx="245.88" ry="20.14" fill="url(#wine)"/>
+<ellipse data-time="5.8" transform="translate(1332.96 119.94) rotate(642.60)" rx="191.86" ry="15.52" fill="url(#fire)"/>
+<ellipse data-time="4.175" transform="translate(1013.75 159.58) rotate(488.95)" rx="256.92" ry="21.08" fill="url(#wine)"/>
+<ellipse data-time="5.825" transform="translate(1335.78 124.84) rotate(648.03)" rx="189.55" ry="16.16" fill="url(#fire)"/>
+<ellipse data-time="4.15" transform="translate(1008.39 159.82) rotate(483.39)" rx="260.27" ry="21.07" fill="url(#wine)"/>
+<ellipse data-time="5.85" transform="translate(1338.44 129.92) rotate(653.58)" rx="186.16" ry="16.80" fill="url(#fire)"/>
+<ellipse data-time="4.125" transform="translate(1003.04 160.02) rotate(477.74)" rx="264.86" ry="21.48" fill="url(#wine)"/>
+<ellipse data-time="5.875" transform="translate(1340.95 135.15) rotate(659.24)" rx="186.47" ry="18.14" fill="url(#fire)"/>
+<ellipse data-time="4.1" transform="translate(997.70 160.20) rotate(472.00)" rx="264.14" ry="21.30" fill="url(#wine)"/>
+<ellipse data-time="5.9" transform="translate(1343.30 140.52) rotate(664.98)" rx="190.24" ry="20.13" fill="url(#fire)"/>
+<ellipse data-time="4.075" transform="translate(992.37 160.36) rotate(466.18)" rx="258.86" ry="20.65" fill="url(#wine)"/>
+<ellipse data-time="5.925" transform="translate(1345.48 146.01) rotate(670.79)" rx="196.14" ry="22.56" fill="url(#fire)"/>
+<ellipse data-time="4.05" transform="translate(987.06 160.52) rotate(460.31)" rx="252.89" ry="20.12" fill="url(#wine)"/>
+<ellipse data-time="5.95" transform="translate(1347.50 151.60) rotate(676.66)" rx="208.91" ry="26.11" fill="url(#fire)"/>
+<ellipse data-time="4.025" transform="translate(981.76 160.70) rotate(454.41)" rx="241.50" ry="18.98" fill="url(#wine)"/>
+<ellipse data-time="5.975" transform="translate(1349.34 157.27) rotate(682.57)" rx="216.75" ry="29.00" fill="url(#fire)"/>
+<ellipse data-time="4" transform="translate(976.48 160.91) rotate(448.49)" rx="229.18" ry="17.91" fill="url(#wine)"/>
+<ellipse data-time="0" transform="translate(1351.00 163.00) rotate(-31.51)" rx="232.48" ry="33.13" fill="url(#fire)"/>
+<ellipse data-time="3.975" transform="translate(971.22 161.16) rotate(442.57)" rx="216.34" ry="16.96" fill="url(#wine)"/>
+<ellipse data-time="0.025" transform="translate(1352.48 168.78) rotate(-25.59)" rx="239.78" ry="36.03" fill="url(#fire)"/>
+<ellipse data-time="3.95" transform="translate(965.99 161.48) rotate(436.66)" rx="208.66" ry="16.97" fill="url(#wine)"/>
+<ellipse data-time="0.05" transform="translate(1353.77 174.58) rotate(-19.69)" rx="253.89" ry="39.97" fill="url(#fire)"/>
+<ellipse data-time="3.925" transform="translate(960.78 161.87) rotate(430.79)" rx="195.80" ry="16.38" fill="url(#wine)"/>
+<ellipse data-time="0.075" transform="translate(1354.87 180.39) rotate(-13.82)" rx="258.52" ry="42.48" fill="url(#fire)"/>
+<ellipse data-time="3.9" transform="translate(955.59 162.35) rotate(424.98)" rx="190.45" ry="17.09" fill="url(#wine)"/>
+<ellipse data-time="0.1" transform="translate(1355.77 186.19) rotate(-8.00)" rx="262.72" ry="44.90" fill="url(#fire)"/>
+<ellipse data-time="3.875" transform="translate(950.44 162.94) rotate(419.24)" rx="186.20" ry="18.10" fill="url(#wine)"/>
+<ellipse data-time="0.125" transform="translate(1356.48 191.96) rotate(-2.26)" rx="267.12" ry="47.32" fill="url(#fire)"/>
+<ellipse data-time="3.85" transform="translate(945.32 163.64) rotate(413.58)" rx="186.33" ry="19.91" fill="url(#wine)"/>
+<ellipse data-time="0.15" transform="translate(1356.98 197.68) rotate(3.39)" rx="260.87" ry="48.06" fill="url(#fire)"/>
+<ellipse data-time="3.825" transform="translate(940.23 164.48) rotate(408.03)" rx="188.92" ry="22.19" fill="url(#wine)"/>
+<ellipse data-time="0.175" transform="translate(1357.28 203.33) rotate(8.95)" rx="252.99" ry="48.49" fill="url(#fire)"/>
+<ellipse data-time="3.8" transform="translate(935.18 165.46) rotate(402.60)" rx="190.70" ry="24.44" fill="url(#wine)"/>
+<ellipse data-time="0.2" transform="translate(1357.37 208.90) rotate(14.38)" rx="247.55" ry="49.19" fill="url(#fire)"/>
+<ellipse data-time="3.775" transform="translate(930.17 166.59) rotate(397.30)" rx="196.78" ry="27.41" fill="url(#wine)"/>
+<ellipse data-time="0.225" transform="translate(1357.24 214.37) rotate(19.67)" rx="236.70" ry="48.97" fill="url(#fire)"/>
+<ellipse data-time="3.75" transform="translate(925.20 167.90) rotate(392.15)" rx="199.44" ry="29.91" fill="url(#wine)"/>
+<ellipse data-time="0.25" transform="translate(1356.90 219.73) rotate(24.82)" rx="230.65" ry="49.34" fill="url(#fire)"/>
+<ellipse data-time="3.725" transform="translate(920.28 169.37) rotate(387.17)" rx="204.10" ry="32.74" fill="url(#wine)"/>
+<ellipse data-time="0.275" transform="translate(1356.34 224.95) rotate(29.81)" rx="225.13" ry="49.67" fill="url(#fire)"/>
+<ellipse data-time="3.7" transform="translate(915.42 171.04) rotate(382.36)" rx="204.91" ry="34.99" fill="url(#wine)"/>
+<ellipse data-time="0.3" transform="translate(1355.57 230.03) rotate(34.62)" rx="220.32" ry="49.95" fill="url(#fire)"/>
+<ellipse data-time="3.675" transform="translate(910.60 172.90) rotate(377.73)" rx="199.92" ry="36.35" fill="url(#wine)"/>
+<ellipse data-time="0.325" transform="translate(1354.56 234.96) rotate(39.24)" rx="217.48" ry="50.38" fill="url(#fire)"/>
+<ellipse data-time="3.65" transform="translate(905.85 174.96) rotate(373.30)" rx="198.61" ry="38.23" fill="url(#wine)"/>
+<ellipse data-time="0.35" transform="translate(1353.34 239.71) rotate(43.67)" rx="218.10" ry="51.16" fill="url(#fire)"/>
+<ellipse data-time="3.625" transform="translate(901.15 177.22) rotate(369.08)" rx="189.11" ry="38.81" fill="url(#wine)"/>
+<ellipse data-time="0.375" transform="translate(1351.89 244.29) rotate(47.89)" rx="216.59" ry="51.46" fill="url(#fire)"/>
+<ellipse data-time="3.6" transform="translate(896.52 179.70) rotate(365.07)" rx="184.55" ry="40.06" fill="url(#wine)"/>
+<ellipse data-time="0.4" transform="translate(1350.21 248.68) rotate(51.91)" rx="217.33" ry="51.92" fill="url(#fire)"/>
+<ellipse data-time="3.575" transform="translate(891.97 182.40) rotate(361.27)" rx="176.29" ry="40.65" fill="url(#wine)"/>
+<ellipse data-time="0.425" transform="translate(1348.30 252.87) rotate(55.70)" rx="220.66" ry="52.60" fill="url(#fire)"/>
+<ellipse data-time="3.55" transform="translate(887.48 185.31) rotate(357.70)" rx="170.45" ry="41.49" fill="url(#wine)"/>
+<ellipse data-time="0.45" transform="translate(1346.17 256.86) rotate(59.27)" rx="217.34" ry="52.10" fill="url(#fire)"/>
+<ellipse data-time="3.525" transform="translate(883.08 188.44) rotate(354.36)" rx="168.19" ry="42.74" fill="url(#wine)"/>
+<ellipse data-time="0.475" transform="translate(1343.80 260.64) rotate(62.61)" rx="212.13" ry="51.15" fill="url(#fire)"/>
+<ellipse data-time="3.5" transform="translate(878.75 191.79) rotate(351.25)" rx="167.64" ry="44.10" fill="url(#wine)"/>
+<ellipse data-time="0.5" transform="translate(1341.21 264.21) rotate(65.73)" rx="207.42" ry="50.11" fill="url(#fire)"/>
+<ellipse data-time="3.475" transform="translate(874.52 195.36) rotate(348.36)" rx="172.00" ry="46.04" fill="url(#wine)"/>
+<ellipse data-time="0.525" transform="translate(1338.39 267.56) rotate(68.61)" rx="199.16" ry="48.36" fill="url(#fire)"/>
+<ellipse data-time="3.45" transform="translate(870.37 199.14) rotate(345.70)" rx="176.91" ry="47.89" fill="url(#wine)"/>
+<ellipse data-time="0.55" transform="translate(1335.33 270.69) rotate(71.27)" rx="184.44" ry="45.49" fill="url(#fire)"/>
+<ellipse data-time="3.425" transform="translate(866.32 203.13) rotate(343.27)" rx="185.36" ry="50.09" fill="url(#wine)"/>
+<ellipse data-time="0.575" transform="translate(1332.05 273.60) rotate(73.70)" rx="172.89" ry="42.96" fill="url(#fire)"/>
+<ellipse data-time="3.4" transform="translate(862.38 207.32) rotate(341.07)" rx="189.72" ry="51.48" fill="url(#wine)"/>
+<ellipse data-time="0.6" transform="translate(1328.54 276.30) rotate(75.91)" rx="157.60" ry="39.72" fill="url(#fire)"/>
+<ellipse data-time="3.375" transform="translate(858.54 211.71) rotate(339.08)" rx="201.00" ry="53.73" fill="url(#wine)"/>
+<ellipse data-time="0.625" transform="translate(1324.80 278.78) rotate(77.89)" rx="145.19" ry="36.80" fill="url(#fire)"/>
+<ellipse data-time="3.35" transform="translate(854.81 216.29) rotate(337.30)" rx="206.36" ry="54.87" fill="url(#wine)"/>
+<ellipse data-time="0.65" transform="translate(1320.84 281.04) rotate(79.67)" rx="131.24" ry="33.54" fill="url(#fire)"/>
+<ellipse data-time="3.325" transform="translate(851.19 221.04) rotate(335.73)" rx="210.95" ry="55.70" fill="url(#wine)"/>
+<ellipse data-time="0.675" transform="translate(1316.66 283.10) rotate(81.24)" rx="123.40" ry="31.11" fill="url(#fire)"/>
+<ellipse data-time="3.3" transform="translate(847.70 225.97) rotate(334.36)" rx="211.93" ry="55.78" fill="url(#wine)"/>
+<ellipse data-time="0.7" transform="translate(1312.26 284.96) rotate(82.62)" rx="117.40" ry="28.88" fill="url(#fire)"/>
+<ellipse data-time="3.275" transform="translate(844.33 231.05) rotate(333.17)" rx="209.10" ry="55.09" fill="url(#wine)"/>
+<ellipse data-time="0.725" transform="translate(1307.63 286.63) rotate(83.81)" rx="115.29" ry="27.18" fill="url(#fire)"/>
+<ellipse data-time="3.25" transform="translate(841.10 236.27) rotate(332.15)" rx="204.91" ry="54.00" fill="url(#wine)"/>
+<ellipse data-time="0.75" transform="translate(1302.80 288.10) rotate(84.82)" rx="118.05" ry="26.16" fill="url(#fire)"/>
+<ellipse data-time="3.225" transform="translate(838.00 241.63) rotate(331.30)" rx="194.58" ry="51.79" fill="url(#wine)"/>
+<ellipse data-time="0.775" transform="translate(1297.75 289.41) rotate(85.67)" rx="120.78" ry="25.12" fill="url(#fire)"/>
+<ellipse data-time="3.2" transform="translate(835.04 247.10) rotate(330.60)" rx="185.78" ry="49.64" fill="url(#wine)"/>
+<ellipse data-time="0.8" transform="translate(1292.49 290.54) rotate(86.38)" rx="130.03" ry="25.05" fill="url(#fire)"/>
+<ellipse data-time="3.175" transform="translate(832.22 252.67) rotate(330.03)" rx="173.82" ry="46.84" fill="url(#wine)"/>
+<ellipse data-time="0.825" transform="translate(1287.03 291.52) rotate(86.95)" rx="134.98" ry="24.34" fill="url(#fire)"/>
+<ellipse data-time="3.15" transform="translate(829.56 258.32) rotate(329.58)" rx="163.75" ry="44.16" fill="url(#wine)"/>
+<ellipse data-time="0.85" transform="translate(1281.37 292.36) rotate(87.39)" rx="144.28" ry="24.32" fill="url(#fire)"/>
+<ellipse data-time="3.125" transform="translate(827.05 264.04) rotate(329.24)" rx="152.70" ry="41.20" fill="url(#wine)"/>
+<ellipse data-time="0.875" transform="translate(1275.52 293.06) rotate(87.74)" rx="149.18" ry="23.67" fill="url(#fire)"/>
+<ellipse data-time="3.1" transform="translate(824.70 269.81) rotate(328.98)" rx="146.99" ry="38.92" fill="url(#wine)"/>
+<ellipse data-time="0.9" transform="translate(1269.47 293.65) rotate(88.00)" rx="154.36" ry="23.12" fill="url(#fire)"/>
+<ellipse data-time="3.075" transform="translate(822.52 275.61) rotate(328.79)" rx="146.05" ry="37.25" fill="url(#wine)"/>
+<ellipse data-time="0.925" transform="translate(1263.24 294.13) rotate(88.18)" rx="154.95" ry="21.96" fill="url(#fire)"/>
+<ellipse data-time="3.05" transform="translate(820.50 281.42) rotate(328.66)" rx="142.82" ry="35.13" fill="url(#wine)"/>
+<ellipse data-time="0.95" transform="translate(1256.82 294.52) rotate(88.31)" rx="151.35" ry="20.25" fill="url(#fire)"/>
+<ellipse data-time="3.025" transform="translate(818.66 287.22) rotate(328.57)" rx="146.26" ry="33.95" fill="url(#wine)"/>
+<ellipse data-time="0.975" transform="translate(1250.24 294.84) rotate(88.41)" rx="150.43" ry="19.05" fill="url(#fire)"/>
+<ellipse data-time="3" transform="translate(817.00 293.00) rotate(328.49)" rx="148.38" ry="32.51" fill="url(#wine)"/>
+<ellipse data-time="1" transform="translate(1243.48 295.09) rotate(88.49)" rx="146.85" ry="17.56" fill="url(#fire)"/>
+<ellipse data-time="2.975" transform="translate(815.52 298.73) rotate(328.41)" rx="151.90" ry="31.25" fill="url(#wine)"/>
+<ellipse data-time="1.025" transform="translate(1236.56 295.30) rotate(88.57)" rx="142.16" ry="16.02" fill="url(#fire)"/>
+<ellipse data-time="2.95" transform="translate(814.23 304.40) rotate(328.31)" rx="153.37" ry="29.65" fill="url(#wine)"/>
+<ellipse data-time="1.05" transform="translate(1229.49 295.48) rotate(88.66)" rx="142.31" ry="15.35" fill="url(#fire)"/>
+<ellipse data-time="2.925" transform="translate(813.13 309.99) rotate(328.18)" rx="155.90" ry="28.22" fill="url(#wine)"/>
+<ellipse data-time="1.075" transform="translate(1222.26 295.64) rotate(88.79)" rx="144.95" ry="15.20" fill="url(#fire)"/>
+<ellipse data-time="2.9" transform="translate(812.23 315.48) rotate(328.00)" rx="151.81" ry="25.82" fill="url(#wine)"/>
+<ellipse data-time="1.1" transform="translate(1214.89 295.80) rotate(88.98)" rx="150.53" ry="15.63" fill="url(#fire)"/>
+<ellipse data-time="2.875" transform="translate(811.52 320.85) rotate(327.74)" rx="148.05" ry="23.50" fill="url(#wine)"/>
+<ellipse data-time="1.125" transform="translate(1207.39 295.98) rotate(89.24)" rx="154.64" ry="15.99" fill="url(#fire)"/>
+<ellipse data-time="2.85" transform="translate(811.02 326.08) rotate(327.39)" rx="141.52" ry="20.82" fill="url(#wine)"/>
+<ellipse data-time="1.15" transform="translate(1199.76 296.18) rotate(89.58)" rx="167.08" ry="17.77" fill="url(#fire)"/>
+<ellipse data-time="2.825" transform="translate(810.72 331.16) rotate(326.95)" rx="135.56" ry="18.31" fill="url(#wine)"/>
+<ellipse data-time="1.175" transform="translate(1192.01 296.42) rotate(90.03)" rx="171.69" ry="18.51" fill="url(#fire)"/>
+<ellipse data-time="2.8" transform="translate(810.63 336.06) rotate(326.38)" rx="129.36" ry="15.85" fill="url(#wine)"/>
+<ellipse data-time="1.2" transform="translate(1184.14 296.71) rotate(90.60)" rx="185.22" ry="20.75" fill="url(#fire)"/>
+<ellipse data-time="2.775" transform="translate(810.76 340.78) rotate(325.67)" rx="122.10" ry="13.34" fill="url(#wine)"/>
+<ellipse data-time="1.225" transform="translate(1176.17 297.07) rotate(91.30)" rx="196.53" ry="22.80" fill="url(#fire)"/>
+<ellipse data-time="2.75" transform="translate(811.10 345.30) rotate(324.82)" rx="117.96" ry="11.43" fill="url(#wine)"/>
+<ellipse data-time="1.25" transform="translate(1168.10 297.51) rotate(92.15)" rx="203.69" ry="24.37" fill="url(#fire)"/>
+<ellipse data-time="2.725" transform="translate(811.66 349.60) rotate(323.81)" rx="115.17" ry="9.85" fill="url(#wine)"/>
+<ellipse data-time="1.275" transform="translate(1159.95 298.03) rotate(93.17)" rx="209.43" ry="25.86" fill="url(#fire)"/>
+<ellipse data-time="2.7" transform="translate(812.43 353.67) rotate(322.62)" rx="117.18" ry="9.14" fill="url(#wine)"/>
+<ellipse data-time="1.3" transform="translate(1151.71 298.66) rotate(94.36)" rx="207.26" ry="26.27" fill="url(#fire)"/>
+<ellipse data-time="2.675" transform="translate(813.44 357.50) rotate(321.24)" rx="123.01" ry="9.17" fill="url(#wine)"/>
+<ellipse data-time="1.325" transform="translate(1143.41 299.39) rotate(95.73)" rx="208.33" ry="27.30" fill="url(#fire)"/>
+<ellipse data-time="2.65" transform="translate(814.66 361.08) rotate(319.67)" rx="131.19" ry="9.71" fill="url(#wine)"/>
+<ellipse data-time="1.35" transform="translate(1135.04 300.23) rotate(97.30)" rx="207.04" ry="28.08" fill="url(#fire)"/>
+<ellipse data-time="2.625" transform="translate(816.11 364.40) rotate(317.89)" rx="145.03" ry="11.28" fill="url(#wine)"/>
+<ellipse data-time="1.375" transform="translate(1126.62 301.20) rotate(99.08)" rx="202.53" ry="28.46" fill="url(#fire)"/>
+<ellipse data-time="2.6" transform="translate(817.79 367.44) rotate(315.91)" rx="155.84" ry="12.56" fill="url(#wine)"/>
+<ellipse data-time="1.4" transform="translate(1118.15 302.29) rotate(101.07)" rx="189.98" ry="27.70" fill="url(#fire)"/>
+<ellipse data-time="2.575" transform="translate(819.70 370.21) rotate(313.70)" rx="171.82" ry="14.79" fill="url(#wine)"/>
+<ellipse data-time="1.425" transform="translate(1109.64 303.51) rotate(103.27)" rx="184.10" ry="28.02" fill="url(#fire)"/>
+<ellipse data-time="2.55" transform="translate(821.83 372.69) rotate(311.27)" rx="184.30" ry="16.67" fill="url(#wine)"/>
+<ellipse data-time="1.45" transform="translate(1101.11 304.87) rotate(105.70)" rx="172.99" ry="27.60" fill="url(#fire)"/>
+<ellipse data-time="2.525" transform="translate(824.20 374.89) rotate(308.61)" rx="200.90" ry="19.34" fill="url(#wine)"/>
+<ellipse data-time="1.475" transform="translate(1092.56 306.37) rotate(108.36)" rx="171.61" ry="28.68" fill="url(#fire)"/>
+<ellipse data-time="2.5" transform="translate(826.79 376.79) rotate(305.73)" rx="205.82" ry="20.42" fill="url(#wine)"/>
+<ellipse data-time="1.5" transform="translate(1084.00 308.00) rotate(111.25)" rx="169.84" ry="29.71" fill="url(#fire)"/>
+<ellipse data-time="2.475" transform="translate(829.61 378.40) rotate(302.61)" rx="212.12" ry="21.87" fill="url(#wine)"/>
+<ellipse data-time="1.525" transform="translate(1075.44 309.77) rotate(114.36)" rx="169.06" ry="30.90" fill="url(#fire)"/>
+<ellipse data-time="2.45" transform="translate(832.67 379.72) rotate(299.27)" rx="218.02" ry="23.41" fill="url(#wine)"/>
+<ellipse data-time="1.55" transform="translate(1066.89 311.68) rotate(117.70)" rx="172.67" ry="32.73" fill="url(#fire)"/>
+<ellipse data-time="2.425" transform="translate(835.95 380.74) rotate(295.70)" rx="219.12" ry="24.37" fill="url(#wine)"/>
+<ellipse data-time="1.575" transform="translate(1058.36 313.71) rotate(121.27)" rx="177.36" ry="34.69" fill="url(#fire)"/>
+<ellipse data-time="2.4" transform="translate(839.46 381.47) rotate(291.91)" rx="219.20" ry="25.30" fill="url(#wine)"/>
+<ellipse data-time="1.6" transform="translate(1049.85 315.88) rotate(125.07)" rx="184.12" ry="36.92" fill="url(#fire)"/>
+<ellipse data-time="2.375" transform="translate(843.20 381.91) rotate(287.89)" rx="214.06" ry="25.58" fill="url(#wine)"/>
+<ellipse data-time="1.625" transform="translate(1041.38 318.16) rotate(129.08)" rx="189.22" ry="38.83" fill="url(#fire)"/>
+<ellipse data-time="2.35" transform="translate(847.16 382.07) rotate(283.67)" rx="216.76" ry="27.14" fill="url(#wine)"/>
+<ellipse data-time="1.65" transform="translate(1032.96 320.57) rotate(133.30)" rx="197.13" ry="41.08" fill="url(#fire)"/>
+<ellipse data-time="2.325" transform="translate(851.34 381.96) rotate(279.24)" rx="217.66" ry="28.52" fill="url(#wine)"/>
+<ellipse data-time="1.675" transform="translate(1024.59 323.08) rotate(137.73)" rx="201.10" ry="42.65" fill="url(#fire)"/>
+<ellipse data-time="2.3" transform="translate(855.74 381.57) rotate(274.62)" rx="218.97" ry="30.04" fill="url(#wine)"/>
+<ellipse data-time="1.7" transform="translate(1016.29 325.69) rotate(142.36)" rx="200.47" ry="43.42" fill="url(#fire)"/>
+<ellipse data-time="2.275" transform="translate(860.37 380.92) rotate(269.81)" rx="226.26" ry="32.53" fill="url(#fire)"/>
+<ellipse data-time="1.725" transform="translate(1008.05 328.38) rotate(147.17)" rx="201.66" ry="44.35" fill="url(#fire)"/>
+<ellipse data-time="2.25" transform="translate(865.20 380.03) rotate(264.82)" rx="227.61" ry="34.16" fill="url(#fire)"/>
+<ellipse data-time="1.75" transform="translate(999.90 331.16) rotate(152.15)" rx="198.23" ry="44.45" fill="url(#fire)"/>
+<ellipse data-time="2.225" transform="translate(870.25 378.89) rotate(259.67)" rx="243.18" ry="37.97" fill="url(#fire)"/>
+<ellipse data-time="1.775" transform="translate(991.83 333.99) rotate(157.30)" rx="196.88" ry="44.73" fill="url(#fire)"/>
+<ellipse data-time="2.2" transform="translate(875.51 377.53) rotate(254.38)" rx="245.05" ry="39.71" fill="url(#fire)"/>
+<ellipse data-time="1.8" transform="translate(983.86 336.89) rotate(162.60)" rx="191.54" ry="44.27" fill="url(#fire)"/>
+<ellipse data-time="2.175" transform="translate(880.97 375.95) rotate(248.95)" rx="258.29" ry="43.17" fill="url(#fire)"/>
+<ellipse data-time="1.825" transform="translate(975.99 339.81) rotate(168.03)" rx="188.57" ry="44.02" fill="url(#fire)"/>
+<ellipse data-time="2.15" transform="translate(886.63 374.17) rotate(243.39)" rx="262.06" ry="45.17" fill="url(#fire)"/>
+<ellipse data-time="1.85" transform="translate(968.24 342.77) rotate(173.58)" rx="185.56" ry="43.61" fill="url(#fire)"/>
+<ellipse data-time="2.125" transform="translate(892.48 372.20) rotate(237.74)" rx="263.33" ry="46.75" fill="url(#fire)"/>
+<ellipse data-time="1.875" transform="translate(960.61 345.73) rotate(179.24)" rx="185.90" ry="43.56" fill="url(#fire)"/>
+<ellipse data-time="2.1" transform="translate(898.53 370.06) rotate(232.00)" rx="263.40" ry="48.08" fill="url(#fire)"/>
+<ellipse data-time="1.9" transform="translate(953.11 348.68) rotate(184.98)" rx="191.27" ry="44.11" fill="url(#fire)"/>
+<ellipse data-time="2.075" transform="translate(904.76 367.76) rotate(226.18)" rx="260.38" ry="48.88" fill="url(#fire)"/>
+<ellipse data-time="1.925" transform="translate(945.74 351.61) rotate(190.79)" rx="196.30" ry="44.46" fill="url(#fire)"/>
+<ellipse data-time="2.05" transform="translate(911.18 365.32) rotate(220.31)" rx="253.08" ry="48.95" fill="url(#fire)"/>
+<ellipse data-time="1.95" transform="translate(938.51 354.50) rotate(196.66)" rx="207.56" ry="45.61" fill="url(#fire)"/>
+<ellipse data-time="2.025" transform="translate(917.76 362.76) rotate(214.41)" rx="241.85" ry="48.32" fill="url(#fire)"/>
+<ellipse data-time="1.975" transform="translate(931.44 357.33) rotate(202.57)" rx="215.26" ry="46.08" fill="url(#fire)"/>
+<ellipse data-time="2" transform="translate(924.52 360.09) rotate(208.49)" rx="229.04" ry="47.33" fill="url(#fire)"/>
+</g>
+<g transform="translate(84 101) scale(1.62)">
+  <defs>
+    <path id="left" d="M5 10Q36 13 55 5C50 68 27 88 2 95Q35 61 27 20Z"/>
+    <path id="right" d="M63 5C94 6 89 45 55 50Q73 79 99 80L83 96Q65 94 46 56Q50 48 52 44C71 41 77 13 63 5Z"/>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="12" y1="91" x2="56" y2="5">
+      <stop offset="0" stop-color="#151522"/>
+      <stop offset=".28" stop-color="#291729"/>
+      <stop offset=".47" stop-color="#70162a"/>
+      <stop offset=".672" stop-color="#a51d28"/>
+      <stop offset="1" stop-color="#5e1422"/>
+    </linearGradient>
+    <linearGradient id="bowl" gradientUnits="userSpaceOnUse" x1="63" y1="6" x2="83" y2="93">
+      <stop offset="0" stop-color="#6b1426"/>
+      <stop offset=".235" stop-color="#c12c1e"/>
+      <stop offset=".4" stop-color="#7d0f27"/>
+      <stop offset=".54" stop-color="#361729"/>
+      <stop offset=".66" stop-color="#701323"/>
+      <stop offset=".81" stop-color="#cf3217"/>
+      <stop offset="1" stop-color="#f47815"/>
+    </linearGradient>
+    <radialGradient id="heat" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(10 9) rotate(-12) scale(62 15)">
+      <stop offset="0" stop-color="#ffbf6e"/>
+      <stop offset=".26" stop-color="#ff9627" stop-opacity="0.91"/>
+      <stop offset=".54" stop-color="#f95410" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#d12610" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="plum" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(23 66) rotate(29) scale(11 37)">
+      <stop offset="0" stop-color="#55466c" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#492844" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amber" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(92 83) rotate(25) scale(39 17)">
+      <stop offset="0" stop-color="#fff2b9"/>
+      <stop offset=".44" stop-color="#ffbc45"/>
+      <stop offset="1" stop-color="#ff5809" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="copper" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(83 16) rotate(30) scale(31 13)">
+      <stop offset="0" stop-color="#fc8b2d" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#f28d41" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="53" y1="5" x2="12" y2="94">
+      <stop offset="0" stop-color="#8f1423" stop-opacity="0"/>
+      <stop offset=".17" stop-color="#ce2930" stop-opacity="0.6"/>
+      <stop offset=".30" stop-color="#f76718" stop-opacity="0.81"/>
+      <stop offset=".398" stop-color="#ffa848" stop-opacity="0.74"/>
+      <stop offset=".436" stop-color="#ffc583" stop-opacity="0.73"/>
+      <stop offset=".534" stop-color="#c8381f" stop-opacity="0.68"/>
+      <stop offset=".65" stop-color="#611734" stop-opacity="0.5"/>
+      <stop offset=".78" stop-color="#38213f" stop-opacity="0.08"/>
+      <stop offset=".88" stop-color="#857d97" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#272534" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="underside" gradientUnits="userSpaceOnUse" x1="47" y1="56" x2="92" y2="89">
+      <stop offset="0" stop-color="#4a1225" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#5e0c2c" stop-opacity="0.85"/>
+      <stop offset=".48" stop-color="#9b101e" stop-opacity="0.84"/>
+      <stop offset=".67" stop-color="#cc4220" stop-opacity="0.79"/>
+      <stop offset=".83" stop-color="#e67829" stop-opacity="0.77"/>
+      <stop offset="1" stop-color="#ffc780" stop-opacity="0.73"/>
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="66" y1="5" x2="63" y2="50">
+      <stop offset="0" stop-color="#ffe0a2" stop-opacity="0.84"/>
+      <stop offset=".24" stop-color="#e8771c" stop-opacity="0.65"/>
+      <stop offset=".58" stop-color="#b37f51" stop-opacity="0"/>
+      <stop offset="1" stop-color="#37122c" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <use href="#left" fill="url(#body)"/>
+  <use href="#right" fill="url(#bowl)"/>
+  <use href="#left" fill="url(#heat)"/>
+  <use href="#left" fill="url(#plum)"/>
+  <use href="#right" fill="url(#amber)"/>
+  <use href="#right" fill="url(#copper)"/>
+  <path fill="url(#fold)" d="M2 95C27 88 50 68 55 5C51 34 32 40 30 61C28 74 20 86 2 95Z"/>
+  <path fill="url(#underside)" d="M46 56Q65 94 83 96L99 80C80 89 62 72 46 56Z"/>
+  <path fill="url(#rim)" d="M63 5C94 6 89 45 55 50C79 41 87 13 63 5Z"/>
+  <g transform="translate(120 17.5) scale(.625)"><g fill="#191916" fill-rule="evenodd">
+    <path d="M0 101V1H43C67 1 81 13 81 34C81 49 73 59 60 64L84 101H57L36 68H23V101ZM23 49H42C52 49 58 44 58 34C58 25 52 21 42 21H23Z"/>
+    <path d="M160 69H106C107.5 80 114 86 125 86C133 86 138 83 142 77L159 84C153 96 141 103 124 103C100 103 84 87 84 63C84 40 100 23 123 23C147 23 162 40 160 69ZM106 55H139C138 45 132 40 123 40C114 40 108 46 106 55Z"/>
+    <path d="M167 101V25H188V36C193 28 201 23 213 23C230 23 240 34 240 53V101H218V57C218 47 213 42 205 42C195 42 189 49 189 60V101Z"/>
+  </g></g>
+</g>
+<text x="85" y="334" font-size="50" fill="#191916" font-family="Georgia, 'Times New Roman', serif" letter-spacing="-2.2">The New <tspan font-style="italic">Renaissance</tspan><tspan fill="#f95410">.</tspan></text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "baseRevision": 1,
+  "target": "stage.key.intensity",
+  "range": [2, 4],
+  "factor": 0.5
+}
