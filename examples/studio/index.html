@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ren · Resonance</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="icon" href="/mark-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="/examples/studio/style.css">
+  <script type="module" src="/examples/studio/main.mjs"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="box" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7ZM3 7l9 5 9-5m-9 5v10"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M4 16h16M9 9l3-3 3 3-3 3Z"/></symbol>
+    <symbol id="full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M9 20H4v-5m16 0v5h-5"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></symbol>
+    <symbol id="compare" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6M15 5h6v14h-6"/></symbol>
+    <symbol id="wave" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="m3 21 5-1L21 7l-4-4L4 16Zm11-15 4 4"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6.5 4.5v15L19 12Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="skip" viewBox="0 0 24 24"><path d="M4 5v14m15-14L8 12l11 7Z"/></symbol>
+    <symbol id="loop" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4M4 13v-3a4 4 0 0 1 4-4h13M7 22l-4-4 4-4m13-3v3a4 4 0 0 1-4 4H3"/></symbol>
+    <symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 10l5 5m-5 0 5-5"/></symbol>
+    <symbol id="speaker" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 9a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="5"/><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(65 12 12)"/></symbol>
+  </svg>
+  <header>
+    <div class="wordmark">
+      <img class="emblem" src="/mark-dark.svg" alt="" width="32" height="32">
+      <img class="name" src="/wordmark.svg" alt="Ren" width="48" height="21">
+    </div>
+    <span class="divider"></span><span class="brand">Studio</span>
+    <div class="spacer"></div>
+    <label class="locale mono">
+      <span id="locale-code" aria-hidden="true">EN</span>
+      <svg aria-hidden="true"><use href="#chevron"/></svg>
+      <select id="language" aria-label="Language"></select>
+    </label>
+    <button id="import" class="action" data-i="up"><span data-text="import">Import</span></button>
+    <input hidden id="upload" type="file" accept="audio/*,.json">
+    <div class="menu">
+      <button class="action primary" id="export" data-i="down" aria-expanded="false"><span data-text="export">Export</span><svg><use href="#chevron"/></svg></button>
+      <div id="options" hidden>
+        <button id="svg" data-i="paper"><span data-text="poster">Poster</span><small>SVG</small></button>
+        <button id="png" data-i="box"><span data-text="snapshot">Scene</span><small>PNG</small></button>
+        <button id="json" data-i="code"><span data-text="project">Project</span><small>JSON</small></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="stage">
+      <canvas id="canvas" aria-label="Resonance"></canvas>
+      <img id="poster" alt="Resonance" hidden>
+      <div class="tools">
+        <div class="switch">
+          <button id="scene" data-i="box" aria-pressed="true"><span data-text="scene">3D Scene</span></button>
+          <button id="print" data-i="paper" aria-pressed="false"><span data-text="print">Poster</span></button>
+        </div>
+        <div class="spacer"></div>
+        <button class="icon" id="home" data-i="orbit" data-tip="camera"></button>
+        <button class="icon" id="expand" data-i="full" data-tip="expand"></button>
+      </div>
+      <div class="caption">
+        <small>01 &nbsp; / &nbsp; <span data-text="study">Signal study</span></small>
+        <h1>Resonance</h1>
+      </div>
+      <span class="hint" data-text="orbit">Drag to orbit</span>
+      <span id="badge" hidden data-text="original">Original</span>
+    </section>
+
+    <aside>
+      <section class="settings">
+        <div class="row"><h2 data-i="sun"><span data-text="light">Key light</span></h2>
+          <button class="icon" id="restore" data-i="reset" data-tip="reset"></button>
+        </div>
+        <label for="amount" class="row"><span data-text="intensity">Intensity</span><output id="percent">50%</output></label>
+        <input type="range" id="amount" min="0" max="100" step="1" value="50">
+        <div class="row"><span data-text="range">Time range</span><small>SEC</small></div>
+        <div class="range">
+          <input type="number" id="start" data-tip="start" min="0" max="5.99" step="0.01" value="2.00">
+          <svg><use href="#arrow"/></svg>
+          <input type="number" id="end" data-tip="end" min="0.01" max="6" step="0.01" value="4.00">
+        </div>
+        <div class="row"><span data-text="color">Light color</span><small id="hex"></small></div>
+        <div id="colors"></div>
+        <button class="action" id="original" data-i="compare" aria-pressed="false"><span data-text="compare">Compare original</span></button>
+      </section>
+      <section class="trace">
+        <div class="row">
+          <h2 data-i="wave"><span data-text="path">Signal path</span></h2>
+          <button id="explain" class="icon" data-i="code" data-tip="inspect"></button>
+        </div>
+        <div class="metrics">
+          <div><small id="unit">RMS</small><output id="rms"></output></div><svg><use href="#arrow"/></svg>
+          <div><small data-text="mapped">Mapped</small><output id="base"></output></div><svg><use href="#arrow"/></svg>
+          <div><small data-text="lightValue">Light</small><output id="value"></output></div>
+        </div>
+      </section>
+    </aside>
+    <section id="transport">
+      <div class="row player">
+        <button class="action primary" id="toggle" data-i="play" data-tip="toggle"></button>
+        <button class="icon" id="rewind" data-i="skip" data-tip="rewind"></button>
+        <button class="icon" id="repeat" data-i="loop" aria-pressed="true" data-tip="loop"></button>
+        <button class="icon" id="mute" data-i="muted" aria-pressed="true" hidden data-tip="mute"></button>
+        <div class="clock"><output id="time"></output><span> / 06.00</span></div>
+        <div class="spacer"></div>
+        <span id="source"></span>
+        <button id="draw" class="icon" data-i="pen" data-tip="draw"></button>
+      </div>
+      <div id="timeline">
+        <canvas id="waveform"></canvas>
+        <input type="range" id="seek" data-tip="seek" min="0" max="5.99" step="0.01" value="3">
+        <div id="region">
+          <button id="left" data-tip="left"></button>
+          <button id="right" data-tip="right"></button>
+        </div>
+        <div id="head"></div>
+      </div>
+      <div class="ticks"><span>0s</span><span>1s</span><span>2s</span><span>3s</span><span>4s</span><span>5s</span><span>6s</span></div>
+    </section>
+  </main>
+  <dialog id="modal">
+    <div class="row"><h2 id="title"></h2><button class="icon" data-i="x" data-tip="close" id="close"></button></div>
+    <div id="pick">
+      <p data-text="pick">Choose a local recording (up to 20 MiB) or a Ren project. Only the first six seconds are used. Short clips end in silence.</p>
+      <button class="action primary" id="choose" data-i="up"><span data-text="open">Open audio or .ren.json</span></button>
+      <button class="action" id="manual" data-i="pen"><span data-text="draw">Draw a signal</span></button>
+      <button class="action" id="demo" data-i="wave"><span data-text="demo">Restore demo</span></button>
+      <p data-text="warning">Opening a file replaces the current work. Export a project first to keep your changes. Nothing is uploaded.</p>
+    </div>
+    <div id="drawing" hidden>
+      <p data-text="drawHelp">Draw from left to right. Higher points make the light brighter and the ellipses larger.</p>
+      <canvas id="pad" width="768" height="312"></canvas>
+      <div class="ticks"><span>0s</span><span>3s</span><span>6s</span></div>
+      <p data-text="applyHelp">Apply to replace the current input with a silent curve. The light settings will stay.</p>
+      <div class="row">
+        <button class="action" id="clear" data-text="clear">Clear</button>
+        <button class="action primary" id="apply" data-text="apply">Apply curve</button>
+      </div>
+    </div>
+    <pre id="trace"></pre>
+  </dialog>
+  <div id="notice" hidden role="status"></div>
+</body>
+</html>
